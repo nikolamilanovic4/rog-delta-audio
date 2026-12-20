@@ -12,7 +12,6 @@ ExecStart=/usr/bin/pactl set-sink-mute "alsa_output.usb-Generic_ROG_DELTA_S_WIRE
 ExecStart=/usr/bin/pactl set-sink-volume "alsa_output.usb-Generic_ROG_DELTA_S_WIRELESS_20121120222026-00.analog-stereo" 100%
 ExecStart=/usr/bin/pactl set-card-profile "alsa_card.usb-Generic_ROG_DELTA_S_WIRELESS_20121120222026-00" "output:iec958-stereo+input:mono-fallback"
 ExecStart=/usr/bin/pactl set-default-sink "alsa_output.usb-Generic_ROG_DELTA_S_WIRELESS_20121120222026-00.iec958-stereo"
-ExecStart=/usr/bin/pactl set-default-source "alsa_input.usb-Generic_ROG_DELTA_S_WIRELESS_20121120222026-00.mono-fallback"
 
 [Install]
 WantedBy=default.target
